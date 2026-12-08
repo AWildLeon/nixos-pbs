@@ -60,14 +60,14 @@ jobs:
 
       - name: Configure Cachix for pulls
         if: github.event_name == 'pull_request'
-        uses: cachix/cachix-action@v17
+        uses: cachix/cachix-action@v18
         with:
           name: awildleon-nixos-pbs
           skipPush: true
 
       - name: Configure Cachix for pulls and pushes
         if: github.event_name != 'pull_request'
-        uses: cachix/cachix-action@v17
+        uses: cachix/cachix-action@v18
         with:
           name: awildleon-nixos-pbs
           authToken: ${{ secrets.CACHIX }}
