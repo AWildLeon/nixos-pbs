@@ -14,7 +14,7 @@
   libxcrypt,
   sg3_utils,
   apt,
-  nettle,
+  nettle_3,
   pam,
   installShellFiles,
   lowdown,
@@ -169,7 +169,7 @@ rustPlatform.buildRustPackage {
     libxcrypt
     sg3_utils
     apt
-    nettle
+    nettle_3
     pam
     libcap
     zstd
